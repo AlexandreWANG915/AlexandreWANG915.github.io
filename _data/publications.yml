@@ -1,4 +1,28 @@
 published:
+  - title: "DiMOS: Doob-Guided Inference-Time Multi-Objective Search for Scientific Design"
+    id: dimos
+    authors: <strong>Ziqing Wang*</strong>, Qijie Zhu*, Weimin Wu*, Zeqi Ye, Minshuo Chen, Han Liu, Kaize Ding (*equal contribution)
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    year: 2027
+    pdf: https://arxiv.org/pdf/2610.05808.pdf
+    image: ./assets/img/DiMOS.png
+    tags: ["AI for Science"]
+    abstract: >-
+      Scientific design often requires jointly satisfying multiple objectives and constraints. Pretrained masked diffusion models provide a generative foundation for this task, but fine-tuning them to meet these objectives and constraints incurs additional training costs, motivating inference-time guidance with frozen models. However, such guidance faces two challenges: pass-or-fail constraints and black-box reward models may provide no useful gradients, while jointly satisfying multiple requirements can leave a small feasible region, making feasible designs difficult to find within a limited inference budget. To address these challenges, we introduce DiMOS, a training-free framework for multi-objective scientific design. Using joint rewards from candidate completions, DiMOS performs approximate Doob-guided local resampling without requiring reward gradients. To allocate computation efficiently, it uses budget-efficient trajectory search to focus computation on promising continuations. Across six DNA, protein, and RNA tasks, DiMOS attains the highest joint success rate at comparable generation times, up to 1.98× the strongest baseline on DNA and protein, while maintaining high sequence uniqueness and naturalness.
+
+  - title: "LatentDx: Latent Multi-Agent Communication for Cross-Hospital Rare-Disease Diagnosis"
+    id: latentdx
+    authors: <strong>Ziqing Wang</strong>, Lili Zhao, Kaize Ding
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    year: 2027
+    pdf: https://arxiv.org/pdf/2606.13945.pdf
+    image: ./assets/img/MedLatentDx.png
+    tags: ["Agentic AI / LLMs", "AI for Science"]
+    abstract: >-
+      Rare diseases affect over 300 million patients across more than 7,000 conditions, yet no single hospital encounters enough cases of any one condition for reliable diagnosis. Cross-hospital collaboration could help by allowing a diagnosing institution to use distributed, case-specific diagnostic evidence, but privacy regulations restrict the transmission of identifiable clinical text across institutional boundaries. This setting raises two challenges: existing medical agent systems often rely on textual evidence exchange, while raw latent states such as hidden states and KV caches may still reveal prompt-derived clinical content. We introduce LatentDx, a latent multi-agent communication framework in which hospital agents keep private clinical records and retrieved cases local, and send compact latent KV blocks to a host agent for rare-disease diagnosis. LatentDx supports two deployment settings: same-backbone hospital agents use latent KV distillation, while hospitals with different LLM backbones use cross-family latent alignment. On CrossRare-Bench, a self-built large-scale rare-disease benchmark with hospital-level partitions, LatentDx improves cross-hospital diagnostic performance while reducing reconstructable clinical content relative to raw-latent communication baselines.
+
   - title: "A Survey of the OpenClaw Ecosystem: From Platform Extensibility to Constraint Design"
     id: openclaw-survey
     authors: <strong>Ziqing Wang</strong>, Qijie Zhu, Yu Xiao, Marcelina A. Przespolewska, Erik C. Nisbet, Han Liu, Kaize Ding
@@ -265,18 +289,6 @@ preprints:
     tags: ["Agentic AI / LLMs", "AI for Science"]
     abstract: >-
       Medical agents built on large language models (LLMs) have advanced rapidly, yet most stay fixed once deployed and do not keep using their experience to improve later attempts. As a result, the same kind of error can recur across patients. To address this, existing self-improvement methods update an agent’s weights or its medical harness from its own experience, but their improving strategy stays fixed and never learns which changes actually help, which caps how much the agent can improve. Recursive self-improvement (RSI) instead improves both the agent and its improving strategy. However, achieving RSI for medical agents is challenging, because clinical workflows rarely come with a reference harness, and a change that fixes early errors may not fix the problems the agent meets later. We propose MedicalRSI, an RSI framework built on Clinical Model-Harness Co-Evolution, in which one model plays two roles. The Solver is the medical agent itself, and the Improver is its learnable improving strategy, which writes a medical harness from the agent’s failures. Each harness is rewarded by its gain over acting without it, and both roles are trained together, so the Improver keeps adapting to the problems the Solver has not yet solved. On multiple benchmarks and LLM backbones, MedicalRSI outperforms existing context-level and weight-level self-improvement methods and transfers well to unseen workflows, new LLMs and new databases, a step toward medical agents that keep improving.
-
-  - title: "LatentDx: Latent Multi-Agent Communication for Cross-Hospital Rare-Disease Diagnosis"
-    id: latentdx
-    authors: <strong>Ziqing Wang</strong>, Lili Zhao, Kaize Ding
-    conference_short: arXiv
-    conference: arXiv preprint, 2026.
-    year: 2026
-    pdf: https://arxiv.org/pdf/2606.13945.pdf
-    image: ./assets/img/MedLatentDx.png
-    tags: ["Agentic AI / LLMs", "AI for Science"]
-    abstract: >-
-      Rare diseases affect over 300 million patients across more than 7,000 conditions, yet no single hospital encounters enough cases of any one condition for reliable diagnosis. Cross-hospital collaboration could help by allowing a diagnosing institution to use distributed, case-specific diagnostic evidence, but privacy regulations restrict the transmission of identifiable clinical text across institutional boundaries. This setting raises two challenges: existing medical agent systems often rely on textual evidence exchange, while raw latent states such as hidden states and KV caches may still reveal prompt-derived clinical content. We introduce LatentDx, a latent multi-agent communication framework in which hospital agents keep private clinical records and retrieved cases local, and send compact latent KV blocks to a host agent for rare-disease diagnosis. LatentDx supports two deployment settings: same-backbone hospital agents use latent KV distillation, while hospitals with different LLM backbones use cross-family latent alignment. On CrossRare-Bench, a self-built large-scale rare-disease benchmark with hospital-level partitions, LatentDx improves cross-hospital diagnostic performance while reducing reconstructable clinical content relative to raw-latent communication baselines.
 
   - title: "Predicting Immune Biomarkers with MultiModal Mixture-of-Expert Pathology Foundation Models Empowers Precision Oncology"
     id: mixtime

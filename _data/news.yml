@@ -1,4 +1,6 @@
 # News items, newest first. `text` may contain inline HTML (links, <strong>).
+- date: "12/2026"
+  text: "Two papers, <a href=\"https://arxiv.org/abs/2610.05808\">DiMOS</a> and <a href=\"https://arxiv.org/abs/2606.13945\">LatentDx</a>, are accepted to ICLR 2027!!"
 - date: "11/2026"
   text: "Glad to release <a href=\"https://real-lab-nu.github.io/MedicalRSI/\">MedicalRSI</a>!!"
 - date: "10/2026"
