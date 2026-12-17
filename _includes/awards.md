@@ -7,7 +7,7 @@
 </ul>
 
 <ul style="margin:0 0 5px;">
-  <li><autocolor>OpenAI Academic Grant (2026)</autocolor></li>
+  <li><autocolor>OpenAI Academic Grant (2025 & 2026)</autocolor></li>
 </ul>
 
 <ul style="margin:0 0 5px;">
