@@ -12,7 +12,7 @@ Other than my work, I am a big fan of the Golden State Warriors. My favorite bas
 
 ## Research Interests
 
-I build **agentic AI systems that learn from interaction, improve from their own experience, and collaborate with other agents**. My research covers recursive self-improvement, self-evolving memory, multi-turn reinforcement learning and post-training, and multi-agent systems, applied to healthcare (clinical EHR workflows, medical VQA, clinical coding, rare-disease diagnosis) and scientific discovery (molecular optimization, biological sequence design). This builds on my earlier work on efficient AI. My research is supported by NVIDIA, OpenAI, and NSF ACCESS.
+I build **agentic AI systems that learn from interaction, improve from their own experience, and collaborate with other agents**. My research covers multi-turn reinforcement learning with fine-grained credit assignment, recursive self-improvement, self-evolving memory, and multi-agent communication, tested in high-stakes, verifiable environments such as clinical EHR workflows and molecular design. This builds on my earlier work on efficient AI. My research is supported by NVIDIA, OpenAI, and NSF ACCESS.
 
 Core directions
 {: .ri-group}
