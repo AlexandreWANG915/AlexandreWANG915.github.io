@@ -406,3 +406,14 @@ html.modal-open { overflow: hidden; }
   body { padding-top: 0; }
   .profile-card, .news-box, .publications ol.bibliography li.pub-item { box-shadow: none; }
 }
+
+/* ---------- Research Interests group labels ---------- */
+
+.ri-group {
+  margin: 22px 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}

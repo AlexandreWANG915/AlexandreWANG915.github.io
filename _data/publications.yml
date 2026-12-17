@@ -70,7 +70,7 @@ published:
     pdf: https://arxiv.org/pdf/2604.12237.pdf
     code: https://github.com/REAL-Lab-NU/MolMem
     image: ./assets/img/MolMem.png
-    tags: ["Agentic AI / LLMs", "AI for Science"]
+    tags: ["Self-Evolving Agents", "Agentic AI / LLMs", "AI for Science"]
     abstract: >-
       In drug discovery, molecular optimization aims to iteratively refine a lead compound to improve molecular properties while preserving structural similarity to the original molecule. However, each oracle evaluation is expensive, making sample efficiency a key challenge for existing methods under a limited oracle budget. Trial-and-error approaches require many oracle calls, while methods that leverage external knowledge tend to reuse familiar templates and struggle on challenging objectives. A key missing piece is long-term memory that can ground decisions and provide reusable insights for future optimizations. To address this, we present MolMem (\textbf{Mol}ecular optimization with \textbf{Mem}ory), a multi-turn agentic reinforcement learning (RL) framework with a dual-memory system. Specifically, MolMem uses Static Exemplar Memory to retrieve relevant exemplars for cold-start grounding, and Evolving Skill Memory to distill successful trajectories into reusable strategies. Built on this memory-augmented formulation, we train the policy with dense step-wise rewards, turning costly rollouts into long-term knowledge that improves future optimization. Extensive experiments show that MolMem achieves 90\% success on single-property tasks (1.5× over the best baseline) and 52\% on multi-property tasks using only 500 oracle calls. Our code is available at https://github.com/REAL-Lab-NU/MolMem.
 
@@ -286,9 +286,22 @@ preprints:
     code: https://github.com/REAL-Lab-NU/MedicalRSI
     page: https://real-lab-nu.github.io/MedicalRSI/
     image: ./assets/img/MedicalRSI.png
-    tags: ["Agentic AI / LLMs", "AI for Healthcare"]
+    tags: ["Self-Evolving Agents", "Agentic AI / LLMs", "AI for Healthcare"]
     abstract: >-
       Medical agents built on large language models (LLMs) have advanced rapidly, yet most stay fixed once deployed and do not keep using their experience to improve later attempts. As a result, the same kind of error can recur across patients. To address this, existing self-improvement methods update an agent’s weights or its medical harness from its own experience, but their improving strategy stays fixed and never learns which changes actually help, which caps how much the agent can improve. Recursive self-improvement (RSI) instead improves both the agent and its improving strategy. However, achieving RSI for medical agents is challenging, because clinical workflows rarely come with a reference harness, and a change that fixes early errors may not fix the problems the agent meets later. We propose MedicalRSI, an RSI framework built on Clinical Model-Harness Co-Evolution, in which one model plays two roles. The Solver is the medical agent itself, and the Improver is its learnable improving strategy, which writes a medical harness from the agent’s failures. Each harness is rewarded by its gain over acting without it, and both roles are trained together, so the Improver keeps adapting to the problems the Solver has not yet solved. On multiple benchmarks and LLM backbones, MedicalRSI outperforms existing context-level and weight-level self-improvement methods and transfers well to unseen workflows, new LLMs and new databases, a step toward medical agents that keep improving.
+
+  - title: "MedicalHarness: A Controlled Evaluation of LLMs and Agent Harnesses on Medical Tasks"
+    id: medicalharness
+    authors: <strong>Ziqing Wang</strong>, Lili Zhao, Kaize Ding
+    conference_short: arXiv
+    conference: arXiv preprint, 2026.
+    year: 2026
+    pdf: https://arxiv.org/pdf/2610.05778.pdf
+    code: https://github.com/REAL-Lab-NU/MedicalHarness
+    image: ./assets/img/MedicalHarness.png
+    tags: ["Self-Evolving Agents", "Agentic AI / LLMs", "AI for Healthcare"]
+    abstract: >-
+      LLM agents are increasingly built for medical work and scored on clinical benchmarks. Each such score, however, comes from a model running inside an agent harness, the system that controls the loop between the model and its environment. An agent's score is therefore a property of a model–harness pair. For medical agents, how much outcomes change with the harness has rarely been measured. Measuring this change, and explaining it, raises two challenges. First, a harness comparison must change nothing but the harness and be repeated across models and kinds of task. Second, comparing whole harnesses leaves their mechanisms bundled together, so it cannot show when an individual mechanism helps. To address these challenges, we present MedicalHarness, a controlled study of models and agent harnesses on medical tasks. We first build MedicalHarnessBench to evaluate agents on 107 tasks across four domains that each test a different harness capability. Using this benchmark, we run five open-weight models under five agent harnesses, changing only the harness within a comparison, and analyze both outcomes and execution traces. To study individual mechanisms, we build MH-Lab, a controlled harness that switches off context management, planning or tool exposure one at a time within a shared execution loop. We find that the harness and its interaction with the model account for about a quarter of the outcome variance, and that no single harness is best across models and tasks. Code and data are available at https://github.com/REAL-Lab-NU/MedicalHarness.
 
   - title: "Predicting Immune Biomarkers with MultiModal Mixture-of-Expert Pathology Foundation Models Empowers Precision Oncology"
     id: mixtime

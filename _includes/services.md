@@ -1,5 +1,11 @@
 ## Professional Services
 
+<h4 style="margin:0 10px 0;">Teaching</h4>
+
+<ul style="margin:0 0 20px;">
+  <li><autocolor>Teaching Assistant, STAT 461: Agentic AI, Northwestern University (Spring 2026). Co-developed lectures, assignments, and project design for the department's first offering.</autocolor></li>
+</ul>
+
 <h4 style="margin:0 10px 0;">Program Committee</h4>
 
 <ul style="margin:0 0 20px;">
