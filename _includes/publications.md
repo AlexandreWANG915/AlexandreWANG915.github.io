@@ -1,7 +1,7 @@
 <h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
 
 {% assign all_pubs = site.data.publications.published | concat: site.data.publications.preprints %}
-{% assign directions = "Agentic AI / LLMs|AI for Science|Efficient AI" | split: "|" %}
+{% assign directions = "Agentic AI / LLMs|AI for Healthcare|AI for Science|Efficient AI" | split: "|" %}
 <div class="pub-filter" role="group" aria-label="Filter publications by research direction">
 <button type="button" class="pub-filter-btn is-active" data-filter="all" aria-pressed="true">All <span class="count">{{ all_pubs.size }}</span></button>
 {% for d in directions %}{% assign n = 0 %}{% for p in all_pubs %}{% if p.tags contains d %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}<button type="button" class="pub-filter-btn" data-filter="{{ d }}" aria-pressed="false">{{ d }} <span class="count">{{ n }}</span></button>
